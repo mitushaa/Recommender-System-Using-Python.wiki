@@ -11,3 +11,5 @@ What is the Apriori Algorithm
 * Here, **Canvas** is known as **Antecedent**, this is an item or a group of items. 
 * **Painting colors** is known as **Consequent**
 
+
+
