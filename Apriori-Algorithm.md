@@ -13,3 +13,4 @@ What is the Apriori Algorithm
 
 
 
+You can find my detailed explaination here- [Click Here](https://github.com/mitushaa/ShopifyInternshipChallenge2020/wiki/Apriori-Algorithm)
