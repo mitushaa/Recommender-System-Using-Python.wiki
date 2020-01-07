@@ -48,4 +48,29 @@ similarity between items or products instead of calculating similarity between
 users, thereby reducing the computational cost. Since the item catalog doesn't
 change rapidly, we don't have to re-compute calculations very often.
 
+As with a user-based collaborative filtering approach there are two steps for an
+item-based collaborative approach:
+1. Calculating the similarity between items.
+2. Predicting the ratings for the non-rated item for an active user by making
+use of previous ratings given to other similar items.
 
+The most common similarity measure used for this approach is cosine similarity.
+Cosine similarity calculates the similarity between two n-dimensional vectors by
+the angle between them in the vector space. Cosine similarity is given by the
+following equation:
+
+Advantages
+Easy to implement
+Neither the content information of the products nor the users' profile
+information is required for building recommendations
+New items are recommended to users giving a surprise factor to the users
+
+Disadvantages
+This approach is computationally expensive as all the user, product, and
+rating information is loaded into the memory for similarity calculations.
+This approach fails for new users where we do not have any information
+about the users. This problem is called the cold-start problem.
+This approach performs very poorly if we have little data.
+Since we do not have content information about users or products, we
+cannot generate recommendations accurately based on rating information
+only.
